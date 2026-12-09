@@ -1,5 +1,5 @@
 
-document.getElementById("myButton").addEventListener("click", () =>{
+document.getElementById("submit").addEventListener("click", () =>{
  let grade = document.getElementById("gradeInput").value;
  let total = 100;
  
