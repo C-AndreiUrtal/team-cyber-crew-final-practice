@@ -1,4 +1,14 @@
 body{
-    background-color: #f0f0f0;
-    color: gold;
+    background-color: skyblue;
+    color: blue;
 }
+.pass{
+    color: green;
+}
+.fail{
+    color: red;
+}
+.text{
+    color:darkblue;
+}
+
